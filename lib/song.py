@@ -47,11 +47,7 @@ class Song:
             cls.artist_count[artist] = 1    
         
 
-song1 = Song("The woman i am", "Gigi Moss", "R&B")
-song2 = Song("High hopes", "Gigi Moss", "Rock")
-song1.add_song_to_count()
-song2.add_song_to_count()
-print(f"{Song.count}")
+ 
 
  
 
